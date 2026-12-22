@@ -71,3 +71,9 @@ ChatWave is an ongoing software development project. The main application struct
 - Project updates are recorded through separate commits with descriptive commit messages.
 - GitHub is used to store and manage the project's source code.
 - The main development branch is `main`.
+
+## 9. Development Workflow
+
+- Project changes are managed using Git.
+- New features and updates are developed in separate branches.
+- Completed changes are merged into the main branch.
