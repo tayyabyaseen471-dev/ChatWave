@@ -1,0 +1,27 @@
+/* Design tokens — from ChatWave_Figma_Design_Package/design-tokens.json */
+:root {
+  --primary: #5b5ce2;
+  --primary-dark: #4b4ccb;
+  --primary-ink: #3f409f;
+  --primary-soft: #eeeeff;
+  --ink: #182230;
+  --ink-2: #344054;
+  --muted: #667085;
+  --faint: #98a2b3;
+  --canvas: #f6f8fb;
+  --surface: #ffffff;
+  --sidebar: #fbfcfe;
+  --rail: #20233b;
+  --rail-active: #393c5b;
+  --line: #e6eaf0;
+  --field: #d0d5dd;
+  --bubble: #f0f2f7;
+  --success: #16a36a;
+  --warning: #f5a623;
+  --danger: #e5484d;
+  --radius-sm: 8px;
+  --radius-field: 9px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --font: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+}
