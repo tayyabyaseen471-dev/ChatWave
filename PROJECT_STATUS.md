@@ -63,3 +63,11 @@ The ChatWave application has its main frontend, backend, database, and authentic
 ## 7. Conclusion
 
 ChatWave is an ongoing software development project. The main application structure and essential functionality have been developed. Further testing, improvements, and deployment preparation are required before the project can be considered fully complete.
+
+## 8. Version Control and GitHub
+
+- Git is used to track project changes and maintain version history.
+- The ChatWave project is maintained in a GitHub repository.
+- Project updates are recorded through separate commits with descriptive commit messages.
+- GitHub is used to store and manage the project's source code.
+- The main development branch is `main`.
